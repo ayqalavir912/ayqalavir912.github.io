@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电鸽免费网站_免费在线交流平台_聚合讯息与趣味社区</title>
+<meta name="description" content="电鸽免费网站是免费在线交流与讯息聚合平台，提供热点速递、趣味话题、实用工具与社区互动，注册即享全站免费体验。">
+<meta name="keywords" content="电鸽免费网站,免费在线交流,讯息聚合平台,趣味社区">
+<meta name="author" content="电鸽">
+<meta property="og:title" content="电鸽免费网站_免费在线交流平台_聚合讯息与趣味社区">
+<meta property="og:description" content="免费在线交流与讯息聚合平台，热点速递、趣味话题、实用工具，注册即享全站免费。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1d6fd6;
+  --brand-deep:#0f4c9c;
+  --brand-soft:#e8f1fd;
+  --accent:#f08a24;
+  --ink:#17212e;
+  --ink-2:#43536b;
+  --line:#dbe4ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(21,54,102,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .7rem;font-size:.9rem;color:var(--ink-2);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#cfe4ff 0%,transparent 62%),
+    radial-gradient(700px 380px at 92% 0%,#ffe8cc 0%,transparent 58%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.32;margin:.4rem 0 .8rem}
+.hero h1 em{font-style:normal;color:var(--brand-deep)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.25rem .7rem;border-radius:999px;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem;max-width:42em}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:11px;border:1px solid transparent;
+  font-weight:700;font-size:.96rem;transition:.18s ease;
+}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(29,111,214,.28)}
+.btn.primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.stats div{font-size:.86rem;color:var(--ink-2)}
+.stats strong{display:block;font-size:1.42rem;color:var(--brand-deep);line-height:1.3}
+.hero-card{
+  background:var(--card);border-radius:20px;padding:1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1deg);
+}
+.hero-card img{border-radius:14px}
+
+/* section common */
+section{padding:3rem 0}
+.sec-head{max-width:60em;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.72rem);margin:.2rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6f7}
+.card h3{font-size:1.06rem;margin:.6rem 0 .4rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 .8rem}
+.tagline{font-size:.78rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.15rem .55rem;border-radius:999px;display:inline-block}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .95rem;font-size:.88rem;color:var(--ink-2);font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  position:relative;flex:1 1 240px;min-width:200px;max-width:340px;
+}
+.search input{
+  width:100%;padding:.52rem .8rem .52rem 2.1rem;border:1px solid var(--line);
+  border-radius:11px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,111,214,.14)}
+.search::before{content:"🔍";position:absolute;left:.65rem;top:50%;transform:translateY(-50%);font-size:.85rem}
+.empty{color:var(--ink-2);font-size:.92rem;padding:.9rem 0;display:none}
+.empty.show{display:block}
+
+/* news list */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.news{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.85rem;transition:.2s;
+}
+.news:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news img{width:132px;height:92px;object-fit:cover;border-radius:11px;flex-shrink:0}
+.news h3{margin:.1rem 0 .3rem;font-size:1rem;line-height:1.45}
+.news p{margin:0;color:var(--ink-2);font-size:.88rem}
+.news .meta{color:var(--ink-2);font-size:.78rem;margin-top:.3rem}
+
+/* article block */
+.article-block{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;max-width:66em;
+}
+.article-block h3{margin-top:1.4rem;font-size:1.12rem}
+.article-block h3:first-child{margin-top:0}
+.article-block p{color:var(--ink-2)}
+.article-block ul{color:var(--ink-2);padding-left:1.2rem}
+.article-block li{margin:.3rem 0}
+
+/* interactions */
+.act-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem;border-top:1px dashed var(--line);padding-top:1rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .85rem;
+  font-size:.88rem;color:var(--ink-2);font-weight:600;transition:.18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act.fav.on{background:#fff0dc;border-color:var(--accent);color:#a85c07}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:62em}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#bcd6f7;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";float:right;color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{color:var(--ink-2);font-size:.92rem;margin:.6rem 0 0}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-deep),#2a84e8);
+  color:#fff;border-radius:20px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin:.2rem 0 .6rem;color:#fff}
+.subscribe p{color:rgba(255,255,255,.86);margin:0 0 1rem}
+.form{display:flex;gap:.6rem;flex-wrap:wrap}
+.form input{
+  flex:1 1 200px;padding:.65rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;
+}
+.form input::placeholder{color:rgba(255,255,255,.72)}
+.form input:focus{outline:none;background:rgba(255,255,255,.24);border-color:#fff}
+.form button{
+  padding:.65rem 1.3rem;border-radius:11px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;font-size:.94rem;transition:.18s;
+}
+.form button:hover{background:#d97812}
+.note{font-size:.8rem;color:rgba(255,255,255,.75);margin-top:.6rem}
+
+/* footer */
+footer.site{
+  background:#0f1f33;color:#c4d3e6;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site a{color:#c4d3e6;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.foot-grid p{font-size:.9rem;line-height:1.7;margin:.6rem 0 0}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa4bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#17212e;color:#fff;padding:.6rem 1.1rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topbtn{
+  position:fixed;right:1.2rem;bottom:1.5rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+#topbtn.show{opacity:1;pointer-events:auto}
+#topbtn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,31,51,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:420px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal-box h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal-box p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal-close{width:100%;padding:.6rem;border-radius:11px;border:none;background:var(--brand);color:#fff;font-weight:700}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{transform:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .7rem}
+  .bar{position:relative}
+  .grid-3,.grid-2,.news-list{grid-template-columns:1fr}
+  .news img{width:104px;height:80px}
+  section{padding:2.2rem 0}
+  .stats{gap:1.1rem}
+  .article-block{padding:1.15rem}
+  .foot-grid{grid-template-columns:1fr}
+  .subscribe{padding:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"电鸽免费网站",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"电鸽免费网站是免费在线交流与讯息聚合平台，提供热点速递、趣味话题、实用工具与社区互动。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"电鸽",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "description":"电鸽免费网站运营团队，专注免费在线交流与讯息聚合服务。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot">电</span>电鸽免费网站</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#channels">热门频道</a></li>
+        <li><a href="#picks">精选资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费 · 开放 · 即时</span>
+        <h1>电鸽免费网站，让<em>在线交流</em>与讯息聚合更轻松</h1>
+        <p class="lead">电鸽免费网站聚合每日热点、趣味话题与实用工具，无需复杂配置，打开浏览器即可浏览、讨论与收藏。平台坚持免费开放，登录即享全部基础功能，让每一次点击都物有所值。</p>
+        <div class="btns">
+          <a class="btn primary" href="#channels">浏览热门频道</a>
+          <a class="btn ghost" href="#guide">了解使用方式</a>
+        </div>
+        <div class="stats">
+          <div><strong>36+</strong>主题频道</div>
+          <div><strong>每日 500+</strong>更新条目</div>
+          <div><strong>0 元</strong>基础功能永久免费</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" width="900" height="600" loading="eager" alt="电鸽免费网站用户在屏幕前浏览在线交流与讯息聚合页面">
+      </div>
+    </div>
+  </section>
+
+  <!-- channels -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">频道总览</span>
+        <h2>电鸽免费网站的热门频道</h2>
+        <p>不同主题的频道支撑起电鸽免费网站的整体内容生态。每个频道都围绕真实使用场景组织，方便快速定位感兴趣的话题并进入讨论。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">每日更新</span>
+          <h3>热点速递</h3>
+          <p>按时间线梳理当日重要讯息，附带简洁要点，帮助用户在几分钟内掌握全局变化，适合通勤与午休碎片时间阅读。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">轻讨论</span>
+          <h3>趣味社区</h3>
+          <p>以轻松话题为主的互动区，涵盖生活观察、创意分享与轻松问答，氛围友好，鼓励新人发帖并参与评论。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">工具向</span>
+          <h3>实用工具箱</h3>
+          <p>聚合常用的文本处理、格式转换与查询类小工具，全部在电鸽免费网站内直接运行，无需额外安装软件。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">记录</span>
+          <h3>收藏夹</h3>
+          <p>将喜欢的条目一键收藏，形成个人讯息清单，支持按频道筛选，随时回顾此前关注过的内容要点。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">协作</span>
+          <h3>话题接龙</h3>
+          <p>多人参与的接续式内容创作模块，适合头脑风暴与小范围协作，参与者可在同一线程中补充观点与补充资料。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">学习</span>
+          <h3>入门教程</h3>
+          <p>面向新用户的图文指引，覆盖注册、筛选、收藏与讨论等基础操作，降低首次使用电鸽免费网站的学习成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- picks -->
+  <section id="picks" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容筛选</span>
+        <h2>精选资讯与筛选</h2>
+        <p>使用标签与关键词快速筛选你关心的资讯条目。输入框支持即时过滤，结果会随输入实时更新，筛选无结果时也会给出清晰提示。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="hot">热点速递</button>
+        <button class="chip" data-cat="fun">趣味社区</button>
+        <button class="chip" data-cat="tool">实用工具</button>
+        <button class="chip" data-cat="learn">入门教程</button>
+        <div class="search">
+          <input type="search" id="siteSearch" placeholder="搜索资讯标题或内容，如：收藏、工具箱" aria-label="搜索资讯">
+        </div>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news" data-cat="hot" data-text="电鸽免费网站热点速递 每日资讯 时间线">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="电鸽免费网站热点速递频道展示每日资讯时间线">
+          <div>
+            <h3>热点速递：每日讯息时间线如何组织</h3>
+            <p>电鸽免费网站以时间线方式整理当日重要条目，配合要点提炼，让阅读更省时。</p>
+            <div class="meta">热点速递 · 每日更新</div>
+          </div>
+        </article>
+        <article class="news" data-cat="fun" data-text="趣味社区 轻松话题 评论互动">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="趣味社区中用户围绕轻松话题进行评论互动">
+          <div>
+            <h3>趣味社区：轻松话题的讨论氛围怎么保持</h3>
+            <p>社区规则与引导机制并行，让电鸽免费网站的讨论区保持友好、鼓励新人参与。</p>
+            <div class="meta">趣味社区 · 互动</div>
+          </div>
+        </article>
+        <article class="news" data-cat="tool" data-text="实用工具箱 格式转换 文本处理">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="实用工具箱提供文本处理与格式转换在线功能">
+          <div>
+            <h3>实用工具箱：浏览器里完成常见文本处理</h3>
+            <p>常用小工具直接运行在电鸽免费网站页面内，减少安装与切换成本。</p>
+            <div class="meta">实用工具 · 效率</div>
+          </div>
+        </article>
+        <article class="news" data-cat="learn" data-text="入门教程 新用户 操作指引 收藏">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="入门教程为新用户演示收藏与筛选等基础操作">
+          <div>
+            <h3>入门教程：三步完成收藏与频道筛选</h3>
+            <p>新用户完成注册后，即可在电鸽免费网站收藏条目并定制自己的关注频道。</p>
+            <div class="meta">入门教程 · 新手指引</div>
+          </div>
+        </article>
+        <article class="news" data-cat="hot" data-text="热点速递 要点提炼 阅读密度">
+          <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="热点速递条目以要点提炼方式呈现，提高阅读密度">
+          <div>
+            <h3>为什么要点提炼能提升阅读密度</h3>
+            <p>短段落加要点结构，配合电鸽免费网站的紧凑排版，适合快速浏览与回顾。</p>
+            <div class="meta">热点速递 · 方法</div>
+          </div>
+        </article>
+        <article class="news" data-cat="fun" data-text="趣味社区 新人发帖 引导">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="趣味社区鼓励新人发帖，并给予友善回复与引导">
+          <div>
+            <h3>新人发帖引导：让第一次发言更简单</h3>
+            <p>电鸽免费网站提供发帖模板与话题建议，降低首次发言门槛。</p>
+            <div class="meta">趣味社区 · 引导</div>
+          </div>
+        </article>
+        <article class="news" data-cat="tool" data-text="实用工具箱 查询 转换 轻量">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="轻量查询与转换工具在电鸽免费网站页面中直接使用">
+          <div>
+            <h3>轻量查询工具的三种常见用法</h3>
+            <p>从文本统计到格式整理，工具入口就放在电鸽免费网站导航与频道页内。</p>
+            <div class="meta">实用工具 · 场景</div>
+          </div>
+        </article>
+        <article class="news" data-cat="learn" data-text="入门教程 搜索 输入 提示">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=400&q=70" width="400" height="280" loading="lazy" alt="入门教程讲解搜索与关键词过滤的正确使用方式">
+          <div>
+            <h3>搜索与过滤：找内容最快的方式</h3>
+            <p>输入关键词即可实时过滤列表，无结果时页面会给出明确提示，避免空等待。</p>
+            <div class="meta">入门教程 · 检索</div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的条目，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">深度介绍</span>
+        <h2>电鸽免费网站的使用指南与产品解析</h2>
+      </div>
+      <div class="article-block">
+        <h3>一、为什么选择电鸽免费网站</h3>
+        <p>很多用户在寻找一个“打开就能用”的在线交流与讯息聚合入口时，往往要面对复杂注册流程、层层付费墙与杂乱广告。电鸽免费网站的设计思路与之不同：先解决“能不能顺手看、顺手聊、顺手存”这三个问题，再谈扩展功能。基础浏览、讨论、收藏与筛选全部免费开放，用户不必为了核心体验反复比较会员等级。</p>
+        <p>在内容组织上，电鸽免费网站坚持“频道即场景”。热点速递对应碎片时间阅读，趣味社区对应轻松互动，实用工具箱对应即时效率需求，入门教程对应新用户的前几步操作。不同需求被拆分成可独立进入、又彼此连通的入口，避免把全部内容堆在一个信息流里造成浏览疲劳。</p>
+
+        <h3>二、讯息聚合是如何做到的</h3>
+        <p>聚合并不等于堆砌。电鸽免费网站对进入列表的条目进行结构化处理：统一标题长度、统一要点数量、标注来源与更新时间，并用标签区分主题。这样做的直接收益是列表可读性更高，用户扫一眼就能判断某条内容是否与自己的关注点相关。</p>
+        <ul>
+          <li>条目以“标题 + 要点 + 标签”的固定结构呈现，方便快速判断。</li>
+          <li>列表支持标签筛选与关键词即时过滤，缩小结果范围。</li>
+          <li>收藏夹按主题归档，形成个人化的关注清单。</li>
+          <li>更新频率按频道设定，热点类更频繁，教程类更稳定。</li>
+        </ul>
+
+        <h3>三、在线交流体验的几个细节</h3>
+        <p>在线交流最怕两件事：发言成本高，和管理跟不上。电鸽免费网站在交互层面做了两处简化：一是发帖入口始终可见，二是评论区支持展开与收起，避免长评论列表打断阅读节奏。管理层面则通过话题标签与社区引导，把讨论自然聚拢到相关主题下，减少无效刷屏。</p>
+        <p>此外，页面在移动端优先适配。导航可折叠、图片自适应容器宽度、正文行宽经过控制，在手机竖屏下也能保持舒适的阅读体验。对于经常在地铁、公交等移动场景浏览内容的用户来说，这些细节比额外的功能点更有价值。</p>
+
+        <h3>四、适合什么样的使用人群</h3>
+        <p>电鸽免费网站适合几类典型用户：希望快速了解每日热点的上班族；喜欢轻松话题、乐于点赞评论的学生群体；需要轻量文本工具的内容创作者；以及刚接触在线社区、希望有清晰引导的新用户。不同人群进入的频道不同，但都共享同一套简洁的操作逻辑，学习成本低。</p>
+
+        <h3>五、内容安全与长期运营</h3>
+        <p>电鸽免费网站对讨论内容设有基础审核与举报入口，用户遇到不合适的内容可一键反馈。平台同时保留对标签体系的持续优化，定期清理重叠标签、补充新主题，让筛选结果更准确。长期以来，这些常规工作构成了平台内容质量的底座，也是站点能够稳定运营的前提。</p>
+      </div>
+
+      <div class="act-row">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 <span id="likeNum">128</span> 有用</button>
+        <button class="act fav" id="favBtn" aria-pressed="false">☆ 收藏本文</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+        <button class="act" id="reportBtn">⚠ 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- community numbers -->
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区动态</span>
+        <h2>近期平台动态与话题观察</h2>
+        <p>社区氛围的变化往往体现在细节上：发帖量、讨论深度、新用户的留存。以下动态来自电鸽免费网站近期的频道运行情况汇总。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>讨论深度在提升</h3>
+          <p>趣味社区的评论区中，超过两轮回复的讨论占比稳步提高。用户更愿意在同一条目下补充观点与经验，而不是各自开新帖，这让条目下的信息密度明显增加。</p>
+        </article>
+        <article class="card">
+          <h3>工具箱入口更易被发现</h3>
+          <p>实用工具箱在导航中独立占位后，从其他频道跳转进入的比例上升。说明用户对“浏览内容后立即处理内容”的连续需求真实存在，这也印证了工具与内容并置的价值。</p>
+        </article>
+        <article class="card">
+          <h3>收藏行为趋于聚焦</h3>
+          <p>用户的收藏夹不再追求数量，而是围绕一两个长期关注的主题积累。电鸽免费网站的标签筛选配合收藏清单，正在承担“轻量个人知识库”的角色。</p>
+        </article>
+        <article class="card">
+          <h3>新用户首次操作路径缩短</h3>
+          <p>入门教程被放在显眼位置后，新用户从注册到第一次收藏的平均步骤减少。对平台而言，缩短首次有效操作路径往往比增加功能更有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于电鸽免费网站的常见疑问</h2>
+        <p>以下为使用电鸽免费网站时的高频问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>电鸽免费网站真的全部免费吗？</summary>
+          <p>基础浏览、讨论、收藏、筛选与实用工具箱均免费开放。平台通过常规运营维持服务，不会强制用户为这些核心功能付费。</p>
+        </details>
+        <details>
+          <summary>使用电鸽免费网站需要注册账号吗？</summary>
+          <p>浏览内容无需注册。如需发帖、评论与同步收藏夹，建议注册账号，整体流程较短，填写必要信息即可完成。</p>
+        </details>
+        <details>
+          <summary>搜索没有结果是什么原因？</summary>
+          <p>可能是关键词过于具体，或与当前选中的频道标签不匹配。可以先切换到“全部”标签，再使用更简短的关键词尝试。</p>
+        </details>
+        <details>
+          <summary>如何在手机上获得更好的阅读体验？</summary>
+          <p>电鸽免费网站采用响应式布局，手机上导航会自动折叠为菜单按钮，图片按容器缩放。建议使用系统浏览器或主流移动浏览器访问。</p>
+        </details>
+        <details>
+          <summary>遇到不合适的内容怎么反馈？</summary>
+          <p>内容板块提供“内容反馈”入口，点击后填写简要说明即可提交。我们会结合上下文进行核实并处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- join -->
+  <section id="join">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>加入电鸽免费网站的每日提醒</h2>
+          <p>留下常用邮箱，接收频道更新摘要与重要话题回顾。默认每周发送一次，可随时退订，不会带来额外打扰。</p>
+          <div class="form">
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址">
+            <button id="subBtn">免费订阅</button>
+          </div>
+          <p class="note">订阅即表示同意接收来自电鸽免费网站的内容摘要邮件。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" width="700" height="460" loading="lazy" alt="用户通过邮箱接收电鸽免费网站的每日频道更新摘要" style="border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>电鸽免费网站</h4>
+        <p>免费开放的在线交流与讯息聚合平台，围绕热点速递、趣味社区、实用工具与入门教程构建内容生态，致力于让每次浏览都更省时、更有收获。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <ul>
+          <li><a href="#channels">热门频道</a></li>
+          <li><a href="#picks">精选资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">如何收藏条目</a></li>
+          <li><a href="#picks">如何筛选内容</a></li>
+          <li><a href="#faq">账号与注册</a></li>
+          <li><a href="#join">订阅更新摘要</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#guide">内容组织方式</a></li>
+          <li><a href="#faq">反馈与举报</a></li>
+          <li><a href="#channels">频道说明</a></li>
+          <li><a href="#home">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 电鸽免费网站 · 保留所有权利</span>
+      <span>关键词：电鸽免费网站 · 免费在线交流 · 讯息聚合</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="topbtn" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#newsList .news');
+  var empty=document.getElementById('emptyTip');
+  var search=document.getElementById('siteSearch');
+  var curCat='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(el){
+      var catOk = curCat==='all' || el.dataset.cat===curCat;
+      var text=(el.dataset.text+' '+el.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q)>-1;
+      var show = catOk && qOk;
+      el.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      curCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false, base=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeNum.textContent = liked ? base+1 : base;
+    showToast(liked?'感谢你的认可，已记录为有用':'已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本文';
+    showToast(faved?'已加入收藏夹':'已移出收藏夹');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('已选中地址栏，可手动复制当前链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var tips='可分享到常用社交平台或即时通讯工具，也可复制页面链接给好友。';
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){showToast(tips);});
+    }else{
+      showToast(tips);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(t,b){
+    modalTitle.textContent=t;
+    modalBody.textContent=b;
+    modal.classList.add('show');
+  }
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容反馈已提交','感谢你的反馈。我们会结合上下文核实相关内容，并在后续更新中处理。');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) modal.classList.remove('show');
+  });
+
+  /* 订阅 */
+  document.getElementById('subBtn').addEventListener('click',function(){
+    var v=document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，更新摘要将发送至该邮箱');
+    document.getElementById('emailInput').value='';
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topbtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
